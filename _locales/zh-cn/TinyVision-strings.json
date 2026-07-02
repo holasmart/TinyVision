@@ -1,0 +1,30 @@
+{
+    "TinyVision.Mode.Face": "人脸",
+    "TinyVision.Mode.Color": "颜色",
+    "TinyVision.Mode.QR": "二维码",
+    "TinyVision.Mode.Card": "卡片",
+
+    "TinyVision.CardType.Straight": "直行",
+    "TinyVision.CardType.Left": "左转",
+    "TinyVision.CardType.Right": "右转",
+    "TinyVision.CardType.Parking": "停车",
+    "TinyVision.CardType.UTurn": "掉头",
+
+    "TinyVision.ColorType.Red": "红色",
+    "TinyVision.ColorType.Green": "绿色",
+    "TinyVision.ColorType.Blue": "蓝色",
+    "TinyVision.ColorType.Yellow": "黄色",
+
+    "TinyVision.begin|block": "初始化 TinyVision 摄像头 TX %tx RX %rx 波特率 %baud",
+    "TinyVision.setMode|block": "设置 TinyVision 模式 %mode",
+
+    "TinyVision.faceDetected|block": "检测到人脸",
+    "TinyVision.faceX|block": "人脸 X 坐标",
+    "TinyVision.faceY|block": "人脸 Y 坐标",
+
+    "TinyVision.isColor|block": "颜色是 %targetColor",
+
+    "TinyVision.qr|block": "二维码内容",
+
+    "TinyVision.isCard|block": "卡片是 %targetCard"
+}
